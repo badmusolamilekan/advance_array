@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gadget | Laptop Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 min-h-screen">
+
+    <nav class="sticky top-0 z-50 glass-effect border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2 justify-between items-center sm:h-28 lg:h-16 md:h-26">
+          <div class="flex items-center gap-2 shrink-0">
+            <div class="bg-blue-600 p-2 rounded-lg">
+              <i class="fas fa-laptop text-white text-xl"></i>
+            </div>
+            <span class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">
+              Gadget Hub
+            </span>
+          </div>
+
+         
+          <div class="flex-1 max-w-md mx-8 ">
+            <div class="relative">
+              <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400 pointer-events-none">
+                <i class="fas fa-search"></i>
+              </span>
+              <input
+                type="text"
+                id="search"
+                oninput="searchGadget()"
+                placeholder="Search by brand..."
+                class="block w-full pl-10 pr-3 py-2 border border-slate-200 rounded-xl leading-5 bg-slate-100 placeholder-slate-500 focus:outline-none focus:bg-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 text-sm"
+              />
+            </div>
+          </div>
+        </div>
+
+        
+        </div>
+
+      </div>
+    </nav>
+
+    <header class="bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          Explore Our Collection
+        </h1>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">
+          Discover the latest high-performance laptops for work, gaming, and creativity.
+        </p>
+      </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+      
+
+      <section
+        id="displayer"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
+      ></section>
+
+      <div
+        id="no-results"
+        class="hidden flex-col items-center justify-center py-20 text-center"
+      >
+        <div class="bg-slate-100 p-6 rounded-full mb-4">
+          <i class="fas fa-search text-4xl text-slate-300"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-slate-900">No laptops found</h3>
+        <p class="text-slate-500 text-sm sm:text-base">
+          Try adjusting your search or filters to find what you're looking for.
+        </p>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+    
+  </body>
+</html>
